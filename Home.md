@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+This is where we store our code documentation
