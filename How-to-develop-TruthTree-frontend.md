@@ -11,3 +11,4 @@
 * Run `npm run test` before creating pull request
 * Pull from master if there are new pull requests that get merged
 * Addition of third-party libraries is encouraged, we don't need to reinvent the wheel; however, do consult with team because there might be other libraries with similar functionalities installed
+* Be mindful of responsive design, as we're catering to both mobile and desktop users, you're frontend components should be functional on both
