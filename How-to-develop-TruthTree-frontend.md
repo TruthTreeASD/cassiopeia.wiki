@@ -1,4 +1,4 @@
-0. Make sure you have node and npm installed
+0. Make sure you have node and npm installed. Tested with `node 8` and above, `npm 5` or above is reccommended
 
 1. Clone this repo `git clone https://github.com/TruthTreeASD/frontend.git`
 
